@@ -146,4 +146,4 @@ awards:
 
 ## Biography
 
-Haowei Liu is a second-year Ph.D. student supervised by Dr. Yi Fang.
+Haowei Liu is a Ph.D. student in Computer Engineering at Santa Clara University, advised by Dr. Yi Fang. His research focuses on information retrieval, search, ranking, and recommendation.
