@@ -8,6 +8,6 @@ publication: "arXiv preprint"
 publication_short: "arXiv preprint"
 summary: "Trajectory-level feedback on failed searches to train search-augmented language models."
 tags: ["Information Retrieval", "Search", "Large Language Models"]
-featured: true
+featured: false
 url_pdf: "https://arxiv.org/pdf/2608.01597"
 ---
