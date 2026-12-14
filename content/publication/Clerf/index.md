@@ -1,13 +1,13 @@
 ---
-title: "CLERF: Contrastive LEaRning for Full Range Head Pose Estimation"
+title: "CLERF: Contrastive LEaRning for Full-Range Head Pose Estimation"
 authors:
 - Ting-Ruen Wei
-- Haowei Liu
 - Huei-Chung Hu
+- Haowei Liu
 - Xuyang Wu
 - Yi Fang
-- Hsin-Tain Wu
-date: "2024-12-03"
+- Hsin-Tai Wu
+date: "2026-04-26"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
@@ -16,11 +16,11 @@ publishDate: "2017-01-01T00:00:00Z"
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
 # Enter a publication type from the CSL standard.
-publication_types: ["article"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "CLERF: Contrastive LEaRning for Full Range Head Pose Estimation"
-publication_short: "CLERF"
+publication: "ICLR 2026 GRaM Workshop (PMLR 326:519–532)"
+publication_short: "ICLR 2026 GRaM Workshop"
 
 # Summary. An optional shortened abstract.
 summary: ""
@@ -31,8 +31,10 @@ tags:
 featured: false
 
 links:
+- name: PMLR
+  url: https://proceedings.mlr.press/v326/wei26a.html
 
-url_pdf: https://arxiv.org/pdf/2412.02066
+url_pdf: https://raw.githubusercontent.com/mlresearch/v326/main/assets/wei26a/wei26a.pdf
 
 
 # Associated Projects (optional).
