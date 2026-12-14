@@ -32,9 +32,12 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        I'm a research assistant at the Santa Clara University. I am interested in various topics about IR, NLP, and AI.
-        
-        Please reach out to collaborate 😃
+        I’m a Ph.D. student in Computer Engineering at Santa Clara University, advised by Yi Fang. My research focuses on information retrieval, search, ranking, and recommendation.
+
+        - [**RaCT**](https://doi.org/10.1145/3767695.3769487) (SIGIR-AP 2025): uses preference optimization to improve passage reranking with language models.
+        - [**HindSearch**](https://arxiv.org/abs/2608.01597) (arXiv preprint, 2026): uses feedback on failed search trajectories to train search-augmented language models.
+
+        I’m happy to hear from others working on search and recommendation.
     design:
       columns: '1'
   - block: collection
