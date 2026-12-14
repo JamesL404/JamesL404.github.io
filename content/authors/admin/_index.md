@@ -18,7 +18,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Research Scientist
+role: Ph.D. Student in Computer Engineering
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -39,12 +39,12 @@ profiles:
     url: https://scholar.google.com/citations?user=J8ZZ2OwAAAAJ&hl=en&authuser=1
 
 interests:
-  - Artificial Intelligence
-  - Natural Language Processing
   - Information Retrieval
+  - Search and Ranking
+  - Recommendation Systems
 
 education:
-  - area: Ph.D. in Computer Science and Engineering
+  - area: Ph.D. in Computer Engineering
     institution: Santa Clara University
     date_start: 2023-09-15
     date_end: ""
